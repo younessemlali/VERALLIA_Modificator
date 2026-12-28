@@ -22188,5 +22188,19 @@
     "emailId": "1a2bbafb2d3cc0fd",
     "emailFrom": "\"Pl@teforme PIXID\" <ne-pas-repondre@pixid.fr>",
     "version": "2.1"
+  },
+  {
+    "numeroCommande": "000720",
+    "numeroContrat": null,
+    "codePoste": "3MANU155",
+    "codeCycle": "SR EQUIPE B 5X8",
+    "qualification": "652a/3MANU155 MANUTENTIONNAIRE-3MANU-155TS",
+    "client": "VERALLIA",
+    "dateDebut": "25/12/2026",
+    "dateExtraction": "2026-12-28 11:03:50",
+    "emailSubject": "PIXID -  Commande - VERALLIA France/Usine de Saint Romain le Puy - Agence n? VMN - Qualification: 652a/3MANU155/MANUTENTIONNAIRE-3MANU-155TS - Code Postal: 42610",
+    "emailId": "1a2bc4221949ef95",
+    "emailFrom": "\"Pl@teforme PIXID\" <ne-pas-repondre@pixid.fr>",
+    "version": "2.1"
   }
 ]
