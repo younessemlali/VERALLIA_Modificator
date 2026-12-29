@@ -22272,5 +22272,19 @@
     "emailId": "1a2c1cb5e07d7d83",
     "emailFrom": "\"Pl@teforme PIXID\" <ne-pas-repondre@pixid.fr>",
     "version": "2.1"
+  },
+  {
+    "numeroCommande": "000736",
+    "numeroContrat": null,
+    "codePoste": "3VICS",
+    "codeCycle": "SR EQUIPE B 5X8",
+    "qualification": "652a/3VICS OPERATEUR QUALITE CONDITIONNEMENT-3VICS",
+    "client": "VERALLIA",
+    "dateDebut": "02/01/2027",
+    "dateExtraction": "2026-12-29 16:54:21",
+    "emailSubject": "PIXID -  Commande - VERALLIA France/Usine de Saint Romain le Puy - Agence n? VMN - Qualification: 652a/3VICS/OPERATEUR QUALITE CONDITIONNEMENT-3VICS - Code Postal: 42610",
+    "emailId": "1a2c286312c5e626",
+    "emailFrom": "\"Pl@teforme PIXID\" <ne-pas-repondre@pixid.fr>",
+    "version": "2.1"
   }
 ]
